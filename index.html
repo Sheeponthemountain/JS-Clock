@@ -11,21 +11,36 @@
     <title>JavaScript-Clock</title>
   </head>
   <body>
-    <h1>The current time is:</h1>
-    <div class="clock">
-      <div class="hours">00</div>
-      <div class="divider">:</div>
-      <div class="minutes">00</div>
-      <div class="devider">:</div>
-      <div class="seconds">00</div>
-    </div>
-    <div class="date">01.12.2026</div>
+    <main class="clocks">
+      <section class="clock-block" id="local">
+        <h1>The current time at your location is:</h1>
+        <div class="clock">
+          <div class="hours">00</div>
+          <div class="divider">:</div>
+          <div class="minutes">00</div>
+          <div class="divider">:</div>
+          <div class="seconds">00</div>
+        </div>
+        <div class="date">01.12.2026</div>
+      </section>
+      <section class="clock-block" id="india">
+        <h1>The current time in India is:</h1>
+        <div class="clock">
+          <div class="hours">00</div>
+          <div class="divider">:</div>
+          <div class="minutes">00</div>
+          <div class="divider">:</div>
+          <div class="seconds">00</div>
+        </div>
+        <div class="date">01.12.2026</div>
+      </section>
+    </main>
     <div class="themes">
       <button data-theme="green">Green</button>
       <button data-theme="red">Red</button>
       <button data-theme="pink">Pink</button>
       <button data-theme="amber">Amber</button>
     </div>
+    <script src="script.js"></script>
   </body>
-  <script src="script.js"></script>
 </html>
